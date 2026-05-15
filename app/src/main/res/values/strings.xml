@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Skilled Workers Marketplace</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="search_workers">Search workers…</string>
+    <string name="book_now">Book Now</string>
+    <string name="call">Call</string>
+    <string name="chat">Chat</string>
+    <string name="experience">Experience: %1$d years</string>
+    <string name="wage">Daily Wage: ₹%1$.2f</string>
+    <string name="available">Available</string>
+    <string name="busy">Busy</string>
+</resources>

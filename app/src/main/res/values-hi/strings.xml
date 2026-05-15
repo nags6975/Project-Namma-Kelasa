@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">कुशल श्रमिक बाजार</string>
+    <string name="login">लॉगिन</string>
+    <string name="register">पंजीकरण</string>
+    <string name="search_workers">श्रमिकों की खोज करें…</string>
+    <string name="book_now">अभी बुक करें</string>
+    <string name="call">कॉल</string>
+    <string name="chat">चैट</string>
+    <string name="experience">अनुभव: %1$d वर्ष</string>
+    <string name="wage">दैनिक वेतन: ₹%1$.2f</string>
+    <string name="available">उपलब्ध</string>
+    <string name="busy">व्यस्त</string>
+</resources>
